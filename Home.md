@@ -1,1 +1,1 @@
-Welcome to the garage_managemet_backend wiki!
+<h1>Welcome to the garage_managemet_backend wiki!</h1>
